@@ -1,0 +1,6 @@
+{
+  "name": "Executive Academic Portfolio",
+  "description": "An executive single-page academic portfolio for a university director, principal, dean, or senior professor showcasing leadership, research, publications, and institutional impact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
